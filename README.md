@@ -7,10 +7,12 @@
 复制下面这一行。安装后可直接接着提供代码、方法段落或旧图。
 
 ```text
-请从 https://github.com/Rayan0508/paper-method-figures 安装唯一的技能 paper-method-figures，按仓库 README 验证。若已有同名技能，先保留原版。安装好后用它处理我接下来发的方法。
+请从 https://github.com/Rayan0508/paper-method-figures 的 skills/paper-method-figures 子目录安装并验证 paper-method-figures，保留已有同名版本。安装后用它处理我接下来发的方法。
 ```
 
-**给执行安装的 AI**　仓库只包含一个技能，入口是 [skills/paper-method-figures/SKILL.md](https://github.com/Rayan0508/paper-method-figures/blob/main/skills/paper-method-figures/SKILL.md)。用户要求安装时，读取入口，检查目标目录是否已有同名技能，再按宿主支持的方式安装 [skills/paper-method-figures](https://github.com/Rayan0508/paper-method-figures/tree/main/skills/paper-method-figures) 整个目录。保留 `agents/` 和 `references/`。无需运行仓库代码、安装其他技能、上传用户文件或修改全局配置。若用户只要求看内容，直接阅读即可。
+**给执行安装的 AI**　用户要安装时，先读 [技能入口](https://github.com/Rayan0508/paper-method-figures/blob/main/skills/paper-method-figures/SKILL.md)。若收到仓库首页链接，请定位到唯一的 [技能目录](https://github.com/Rayan0508/paper-method-figures/tree/main/skills/paper-method-figures)。Codex 安装器需要含子目录的完整链接，直接传首页会报缺少路径。
+
+安装前检查是否已有同名技能。仅安装 `skills/paper-method-figures` 整个目录，保留 `agents/` 和 `references/`。无需执行示例、安装其他技能、上传用户文件或修改全局配置。若用户只要求看内容，直接阅读即可。
 
 ### 在 Codex 中安装
 
@@ -20,11 +22,11 @@
 $skill-installer install https://github.com/Rayan0508/paper-method-figures/tree/main/skills/paper-method-figures
 ```
 
-如安装器要求分别填写仓库与路径，使用 `--repo Rayan0508/paper-method-figures --path skills/paper-method-figures`。可查阅 [OpenAI 安装器说明](https://github.com/openai/skills/blob/main/skills/.system/skill-installer/SKILL.md)。
+如安装器要求分别填写仓库与路径，使用 `--repo Rayan0508/paper-method-figures --path skills/paper-method-figures`。可查阅 [OpenAI 安装器说明](https://github.com/openai/codex/blob/main/codex-rs/skills/src/assets/samples/skill-installer/SKILL.md)。
 
 ### 手动安装或使用其他客户端
 
-若没有内置安装器，从仓库的 **Code → Download ZIP** 下载并解压，取出 `skills/paper-method-figures` 文件夹。选一个位置即可，已有同名目录时不要直接覆盖。
+若没有内置安装器，从仓库的 **Code → Download ZIP** 下载并解压，或在临时目录用 `git clone --depth 1 https://github.com/Rayan0508/paper-method-figures.git` 获取副本。取出 `skills/paper-method-figures` 文件夹。选一个位置即可，已有同名目录时不要直接覆盖。
 
 | 使用范围 | 复制后应看到的入口 |
 | --- | --- |
@@ -36,9 +38,9 @@ $skill-installer install https://github.com/Rayan0508/paper-method-figures/tree/
 
 ## 验证是否可用
 
-确认技能目录内有 `SKILL.md`、`agents/openai.yaml` 和 `references/` 中的四个 Markdown 文件。确认客户端能识别 `paper-method-figures`。若尚未出现，重新打开会话，必要时重启客户端。向用户说明实际安装位置和识别结果，分清已复制文件与客户端已识别。
+确认技能目录内有 `SKILL.md`、`agents/openai.yaml` 和 `references/` 中的四个 Markdown 文件。再查看客户端技能列表，说明实际路径和是否已识别。若尚未识别，当前会话可以直接读取刚安装的 `SKILL.md` 和所需参考文件完成任务。新开会话后再检查，必要时重启客户端。
 
-复制下面的请求可检查用法，无需生成图片。
+复制下面的请求可检查用法，无需生成图片。示例中的 `$paper-method-figures` 是 Codex 的调用方式。其他客户端可用对应语法，或直接要求 AI 读取并使用 `paper-method-figures`。
 
 ```text
 请用 $paper-method-figures 读取随包的跳连实例。只告诉我条件向量应该接到哪里，去掉哪些训练专用内容后还能推理，不要出图。

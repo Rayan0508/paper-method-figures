@@ -7,7 +7,7 @@
 | 看哪张图 | 顺着什么读 | 落到自己的图上 |
 | --- | --- | --- |
 | [U-Net，图 1](https://arxiv.org/pdf/1505.04597#page=2) | 看编码端与解码端怎样按分辨率对齐，通道数跟着哪组特征 | 沿同尺度追到跳连的终点。按自己的实现标出裁剪、对齐、拼接或相加，保留实际层数 |
-| [FiLM，图 2、3](https://arxiv.org/pdf/1709.07871#page=2) | 先看条件如何变成逐通道系数，再看系数进入残差块的哪一步 | 总图交代条件来源，放大图交代缩放、偏移与归一化的顺序。只有用到这些运算才画 |
+| FiLM，[图 2](https://arxiv.org/pdf/1709.07871#page=2)、[图 3](https://arxiv.org/pdf/1709.07871#page=3) | 先看条件如何变成逐通道系数，再看系数进入残差块的哪一步 | 总图交代条件来源，放大图交代缩放、偏移与归一化的顺序。只有用到这些运算才画 |
 | [ControlNet，图 3](https://openaccess.thecvf.com/content/ICCV2023/papers/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.pdf#page=4) | 沿条件支路逐级查找它和主干相接的位置，辨认冻结与可训练部分 | 逐一画出真实注入点。从自己的训练设置核实冻结范围、投影层和合流操作 |
 | [DiT，图 3](https://openaccess.thecvf.com/content/ICCV2023/papers/Peebles_Scalable_Diffusion_Models_with_Transformers_ICCV_2023_paper.pdf#page=3) | 一边看图块序列如何进入主干，一边看不同条件机制在块内的区别 | 同一模块只展开关键细节。并列备选方案用独立小图，避免被读成前后执行 |
 | [GeoDiff-SAR II，图 3](https://arxiv.org/pdf/2605.21116#page=5) | 对照训练与推理怎样从不同来源得到空间条件 | 把观测得到的条件和模型计算的条件分行画。标出推理现场确实能取得的输入 |
