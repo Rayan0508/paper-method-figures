@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文方法图与网络架构图"
+  short_description: "从真实实现提炼技术改动，画清网络结构、输入输出和训练推理路径"
+  default_prompt: "请用 $paper-method-figures 根据我提供的代码和方法说明画一张论文架构图，突出新增运算、输入输出及训练和推理的差别。"
